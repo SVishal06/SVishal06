@@ -1,6 +1,5 @@
 <h1 align="center">Hi, I'm Vishal 👋</h1>
 <p align="center">Computer Science Engineering student · Full-stack & AI developer · Building things that ship</p>
-
 <p align="center">
   <a href="https://vishalbuild.hashnode.dev"><img src="https://img.shields.io/badge/Blog-Vishal_Builds-black?style=flat-square" /></a>
   <a href="mailto:vishals040906@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-black?style=flat-square" /></a>
@@ -13,7 +12,10 @@
 
 3rd-year CSE student at Rajalakshmi Engineering College, Chennai. I build full-stack apps and explore applied AI, with side interests in 3D modeling and technical writing.
 
-Recently completed an AI Development Internship at Infivion Technologies, working on a conversational wellness app: NLP pipeline design, multilingual support, and full-stack integration.
+### Experience
+
+**AI Development Intern · Infivion Technologies** *(Jun – Jul 2026)*
+Worked on **Sentira AI**, a conversational wellness companion app. Designed the NLP model pipeline (DistilBERT classification + GPT-2 response generation), built multilingual support, implemented a mood-based UI system, and handled full-stack integration across Angular, Node.js, Express.js, and MongoDB. *(Proprietary — repo not public)*
 
 ### Tech Stack
 
