@@ -36,6 +36,9 @@ Worked on **Sentira AI**, a conversational wellness companion app. Designed the 
 **[FMCG Distribution Unit Management System](https://fmcg-app-ten.vercel.app)**
 Full-stack platform built for a real distribution business. Dynamic payment spillover logic, multi-tenant RBAC, CSV bulk upload, and a keep-alive cron architecture for uptime on free-tier hosting.
 
+**Sentira AI** *(Infivion Technologies — proprietary)*
+Conversational wellness companion app. Built the NLP pipeline (DistilBERT + GPT-2), multilingual support, mood-based UI color system, and full-stack integration across Angular, Node.js, Express.js, and MongoDB.
+
 ### Writing
 
 I write about what I build at [vishalbuild.hashnode.dev](https://vishalbuild.hashnode.dev) — real projects, real tradeoffs, no fluff.
