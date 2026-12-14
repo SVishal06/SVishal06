@@ -1,48 +1,39 @@
-<h1 align="center">Hi, I'm Vishal 👋</h1>
-<p align="center">Computer Science Engineering student · Full-stack & AI developer · Building things that ship</p>
-<p align="center">
-  <a href="https://vishalbuild.hashnode.dev"><img src="https://img.shields.io/badge/Blog-Vishal_Builds-black?style=flat-square" /></a>
-  <a href="mailto:vishals040906@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-black?style=flat-square" /></a>
-  <a href="https://www.linkedin.com/in/vishal-s-272b86330/"><img src="https://img.shields.io/badge/LinkedIn-Connect-black?style=flat-square" /></a>
-</p>
+# Hi, I'm Vishal
+
+**Full-stack + NLP · Building AI features end to end: model, backend, UI**
+
+3rd-year CSE student at Rajalakshmi Engineering College, Chennai. I like building things real people use, and I'm working toward shipping AI features end to end.
+
+## What I've built
+
+### Inventory & Product Catalog System · *solo*
+A stock and catalog system that my family's electrical-goods distribution business uses every day.
+**Stack:** Next.js · TypeScript · PostgreSQL (Neon) · Prisma · Tailwind · Vercel
+**Next up:** a demand-forecasting and restock-advisor layer trained on daily stock uploads.
+[Live](https://inventory-catalog-gray.vercel.app)
+
+### Suno · *team, Wispr Flow x Scaler hackathon*
+A voice-first daily check-in for heart-failure patients. It takes speech in Tamil, Hindi or code-mixed language, transcribes it, extracts symptoms, tracks voice-feature drift, and replies by voice to flag early warning signs for health workers.
+**Stack:** Python · Google Gemini (STT, extraction, TTS) · Parselmouth · Docker
+[Repo](https://github.com/SVishal06/Wisperflow)
+
+### Adversarial Security Patrol Planner
+Uses a Stackelberg security game to compute randomized patrol schedules that a watching intruder can't predict, solved with linear programming and tested against rational and bounded-rational attackers.
+**Stack:** Python · FastAPI · NetworkX · SciPy · JavaScript
+[Repo](https://github.com/SVishal06/FOAI)
+
+## Experience
+**AI Development Intern** (Jun – Jul 2026): led a small team building an NLP model for a client. I owned the project, worked directly with the client, and delivered ahead of the deadline.
+
+## Tech
+**Languages:** Python · Java · C · TypeScript · Dart
+**Web:** Next.js · React · Node.js · FastAPI · Tailwind
+**Data & AI:** PostgreSQL · Prisma · MongoDB · NLP · Gemini API
+**Tools:** Git · Docker · Vercel
+
+## Writing
+I write about what I build at [vishalbuild.hashnode.dev](https://vishalbuild.hashnode.dev).
 
 ---
-
-### About
-
-3rd-year CSE student at Rajalakshmi Engineering College, Chennai. I build full-stack apps and explore applied AI, with side interests in 3D modeling and technical writing.
-
-### Experience
-
-**AI Development Intern · Infivion Technologies** *(Jun – Jul 2026)*
-Worked on **Sentira AI**, a conversational wellness companion app. Designed the NLP model pipeline (DistilBERT classification + GPT-2 response generation), built multilingual support, implemented a mood-based UI system, and handled full-stack integration across Angular, Node.js, Express.js, and MongoDB. *(Proprietary — repo not public)*
-
-### Tech Stack
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white" />
-</p>
-
-### Featured Projects
-
-**[FMCG Distribution Unit Management System](https://fmcg-app-ten.vercel.app)**
-Full-stack platform built for a real distribution business. Dynamic payment spillover logic, multi-tenant RBAC, CSV bulk upload, and a keep-alive cron architecture for uptime on free-tier hosting.
-
-**Sentira AI** *(Infivion Technologies — proprietary)*
-Conversational wellness companion app. Built the NLP pipeline (DistilBERT + GPT-2), multilingual support, mood-based UI color system, and full-stack integration across Angular, Node.js, Express.js, and MongoDB.
-
-### Writing
-
-I write about what I build at [vishalbuild.hashnode.dev](https://vishalbuild.hashnode.dev) — real projects, real tradeoffs, no fluff.
-
----
-
-<p align="center"><sub>Open to freelance work and collaboration on interesting problems.</sub></p>
+**Looking for startup internships** (India or remote) in AI/ML/NLP or full-stack.
+[Email](mailto:vishals040906@gmail.com) · [LinkedIn](https://linkedin.com/in/vishal-s-272b86330) · [Portfolio](https://svishal06.github.io)
