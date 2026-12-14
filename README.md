@@ -20,7 +20,7 @@ A voice-first daily check-in for heart-failure patients. It takes speech in Tami
 ### Adversarial Security Patrol Planner
 Uses a Stackelberg security game to compute randomized patrol schedules that a watching intruder can't predict, solved with linear programming and tested against rational and bounded-rational attackers.
 **Stack:** Python · FastAPI · NetworkX · SciPy · JavaScript
-[Repo](https://github.com/SVishal06/FOAI)
+[Repo](https://github.com/SVishal06/security-patrol-planner)
 
 ## Experience
 **AI Development Intern** (Jun – Jul 2026): led a small team building an NLP model for a client. I owned the project, worked directly with the client, and delivered ahead of the deadline.
